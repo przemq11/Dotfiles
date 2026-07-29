@@ -1,0 +1,48 @@
+format = """
+[░▒▓](#5e7594)\
+[ 󰣇 ](bg:#5e7594 fg:#0f1419)\
+[](bg:#3c4b66 fg:#5e7594)\
+$username\
+[ |](fg:#a0b3c6 bg:#3c4b66)\
+[](bg:#2c384e fg:#3c4b66)\
+$directory\
+[](fg:#2c384e bg:#1c2433)\
+$time\
+[ ](fg:#1c2433)\
+\n$character"""
+
+[username]
+show_always = true
+style_user = "fg:#e3e5e5 bg:#3c4b66"
+style_root = "fg:#ff5555 bg:#3c4b66"
+format = "[ $user]($style)"
+
+[directory]
+disabled = false
+style = "fg:#e3e5e5 bg:#2c384e"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"~" = "Arch "
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:#1c2433"
+format = '[[ 󰥔 $time ](fg:#a0b3c6 bg:#1c2433)]($style)'
+
+[character]
+success_symbol = "[❯](bold #5e7594)"
+error_symbol = "[❯](bold #ff5555)"
+
+[git_branch]
+disabled = true
+
+[git_status]
+disabled = true
